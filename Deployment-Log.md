@@ -7,3 +7,4 @@ This page tracks all deployments made through our GitHub Actions workflow.
 | Time | Environment | Run Number | Deployed By |
 |------|------------|------------|-------------|
 | 2025-05-10 13:14:50 UTC | Staging | 9 | deebuj |
+| 2025-05-10 13:23:52 UTC | Production | 9 | deebuj |
