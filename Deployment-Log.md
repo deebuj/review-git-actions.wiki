@@ -1,0 +1,14 @@
+# Deployment Log
+
+This page tracks all deployments made through our GitHub Actions workflow.
+
+## staging Deployments
+
+| Time | Run Number | Deployed By |
+|------|------------|-------------|
+
+## production Deployments
+
+| Time | Run Number | Deployed By |
+|------|------------|-------------|
+| 2025-05-11 13:04:56 UTC | 26 | deebuj |
