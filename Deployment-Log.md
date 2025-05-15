@@ -13,6 +13,7 @@ This page tracks all deployments made through our GitHub Actions workflow.
 
 | Time | Run Number | Deployed By |
 |------|------------|-------------|
+| 2025-05-15 12:56:49 UTC | 28 | deebuj |
 | 2025-05-11 13:27:53 UTC | 27 | deebuj |
 | 2025-05-11 13:05:45 UTC | 26 | deebuj |
 | 2025-05-11 13:04:56 UTC | 26 | deebuj |
